@@ -3,7 +3,17 @@
 > LiffeyPay Ltd is a **fictional** company created for this portfolio. Any resemblance to a real company is coincidental.
 
 ## About the project
-[2–3 sentences: what LiffeyPay is (Dublin e-money fintech, ~120 staff, AWS), and that you are building its ISO/IEC 27001:2022 ISMS with DORA and GDPR in mind.]
+LiffeyPay Ltd is a fictional e-money institution based in Dublin, authorised by the Central
+Bank of Ireland. It has around 120 staff, serves about 18,000 SME customers across the EU,
+and runs its payment platform entirely on AWS. In this project I am building LiffeyPay's
+Information Security Management System (ISMS) to ISO/IEC 27001:2022, taking into account the
+EU regulations a fintech in Ireland must meet – mainly DORA (Digital Operational Resilience
+Act) and GDPR.
+
+I built this project to develop hands-on GRC skills for entry-level roles in Ireland, alongside the ISO 27001 Foundations course. 
+The project follows the ISO 27001 Plan-Do-Check-Act cycle: defining the scope, identifying
+assets, assessing risks, selecting controls, writing policies, managing third-party risk and
+auditing the result. All documents are written as they would be for a real company.
 
 ## What's inside
 | Folder | Contents | Standard reference |
@@ -31,6 +41,11 @@
   residual risk can never exceed inherent risk.
 - **Accountability can't be outsourced.** A supplier can run a service, but the risk owner
   is always a LiffeyPay role – a core DORA principle.
+
+## Tools Used
+- Excel
+- draw.io
+- Github
 
 ## Status
 - [**x**] Day 1 – Context, scope, assets, data flows
